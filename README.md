@@ -47,6 +47,3 @@ The model is inspired by **Sully Chen’s behavioral cloning project** and updat
    ```bash
    git clone https://github.com/AdarshSorout/Self-Driving-Car-using-NVIDIA-s-End-to-End-CNN-Model.git
    cd Self-Driving-Car-using-NVIDIA-s-End-to-End-CNN-Model
-
-## Demo Video 🎥
-[![Demo Video]([https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg)](https://youtu.be/Uf29VDFiUs8)]
